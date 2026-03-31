@@ -1,0 +1,1 @@
+package com.fsad.auth.entity;
